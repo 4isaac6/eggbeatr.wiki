@@ -7,16 +7,16 @@ The wiki describes the layout and general use of the eggbeatr scheduling applica
 
 ## Getting Started
 
-The application offers a "Get Started" walk through of the application, starting at the landing page and guiding a user through the major components of the application.
+The application offers a "Getting Started" walk through of the application, starting at the landing page and guiding a user through the major components of the application.
 
 On starting the application, each section is populated with default values, providing a template on how further information should be input. These values can be modified immediately or used to explore the complete functionality of the application.
 
-The four principle components are described in detail below. In short, the values input to the Instructors, Lessons, and Privates Lessons components are used to create a schedule in the Grid component.
+The four principle components are described in detail below. In short, the values input to the Instructors, Lessons, and Private Lessons components are used to create a schedule in the Grid component.
 
 
 ## Major Components
 
-eggbeatr is composed of 4 major components: Instructors, Lessons, Privates Lessons, Grid. Each component combines their data in order to produce a schedule.
+eggbeatr is composed of 4 major components: Instructors, Lessons, Private Lessons, Grid. Each component combines their data in order to produce a schedule.
 
 The information input to each component is stored locally in the web browser using Session Storage. This allows the information to be persistent through browser refresh, but not transfer from browser tab/page to another. In the future, this information will be stored in a database, so it may e persistent between sessions. To clear the stored information, pass the query parameter "clearStorage=session", like this:
 http://web.uvic.ca/~ibs/?clearStorage=session
@@ -31,7 +31,7 @@ The WSI certification field reacts to the currency the instructor's certificatio
 * Yellow: The certification will expire in 90 days or less.
 * Red: The certification has expired.
 
-To facilitate the colour coding, the dates must be input with forward slashes as separators (e.g., 2000-12-31) and formatted as yyyy-mm-dd.
+To facilitate the colour coding, the dates must be input with hyphens as separators (e.g., 2000-12-31) and ordered either as yyyy-mm-dd.
 
 It is important to note that instructors with expired WSI certifications will not be included in the process to create grids, and will not be included in the checklist.
 
@@ -51,7 +51,7 @@ The Lessons component is the main data field of the application. This section ta
 
 ### Private Lessons
 
-The Privates Lessons component is similar to the Lessons component, however, these lessons have fixed instructors, times, and durations.
+The Private Lessons component is similar to the Lessons component, however, these lessons have fixed instructors, times, and durations.
 
 A private lesson can be added to the schedule by entering the required information. By default, each private lesson will be included in the schedule.
 
@@ -74,7 +74,7 @@ The Grid component is responsible for creating and displaying the schedules. In 
 * Yellow: (Lessons only) Only private lessons will be included.
 * Red: The component has an unacceptable value.
 
-The checklist updates automatically when the Instructors, Lessons, or Privates Lessons components are updated.
+The checklist updates automatically when the Instructors, Lessons, or Private Lessons components are updated.
 
 In addition to minimum values, there is also a threshold on maximum values. In short, there must be enough slots to place lessons. As an example, six instructors can teach six lessons, however, one instructor may not teach six lessons.
 
